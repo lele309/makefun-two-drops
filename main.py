@@ -4,4 +4,4 @@ TEXT = "Lovely of you to leave two drops: just enough for the next person to kno
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(TEXT.strip())
